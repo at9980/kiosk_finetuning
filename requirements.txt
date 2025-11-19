@@ -1,0 +1,14 @@
+transformers[torch]
+accelerate
+peft
+bitsandbytes
+datasets
+sentencepiece
+hf_transfer
+vllm
+langserve[all]
+langchain
+fastapi
+uvicorn
+pydantic
+sse_starlette
